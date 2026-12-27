@@ -18,3 +18,7 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current implementation evidence
 
 - SRC-01.1, SRC-02.1: A detector-independent Python reference implements SI chirp mass, circular Kepler GW frequency, quadrupole frequency evolution, and fixed-redshift observer-frame transformations. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
+
+## Current spectral research implementation
+
+- An explicit reference-amplitude power law complements the circular-binary reference. See [validation](docs/VALIDATION.md). Further acceptance criteria remain open.

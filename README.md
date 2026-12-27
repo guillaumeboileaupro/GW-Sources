@@ -10,6 +10,8 @@ Source parameter sets, intrinsic waveform representations, source population man
 
 A detector-independent Python reference implements SI chirp mass, circular Kepler GW frequency, quadrupole frequency evolution, and fixed-redshift observer-frame transformations.
 
+An explicit reference-amplitude power law complements the circular-binary reference.
+
 ## Technology
 
 Python; optional native kernels. Linux is the target platform. Software releases are distributed through GitHub Releases and applicable Python and Conda package channels.
