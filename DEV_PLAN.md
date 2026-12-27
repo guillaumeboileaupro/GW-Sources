@@ -46,3 +46,18 @@ Release independent Python API, CLI and notebook examples using synthetic fixtur
 2. Implement the domain-specific functionality and compare against documented references.
 3. Integrate compatible dependency releases with contract tests.
 4. Qualify Linux distribution artifacts and document limitations.
+
+## Implementation sequence and acceptance
+
+Own detector-neutral source parameters, waveform contracts and population interfaces. DWDs and EMRIs own their specialized populations, while LISA-Source and ET-Source own detector projections.
+
+Start with contracts and independently runnable synthetic fixtures. Implement model families in isolation; integrate only compatible interfaces. Run scientific reference comparisons separately from software checks.
+
+| Checkpoint | Parent | Work | Acceptance evidence |
+| --- | --- | --- | --- |
+| SRC-01.1 | SRC-01 | Distinguish source and observer frames | Record mass and frequency frame, redshift, distance convention, inclination and polarization. Test round trips and explicit rejection of incompatible frames. |
+| SRC-02.1 | SRC-02 | Specify compact-binary waveform families | Expose documented BBH, BNS and other supported waveform adapters with parameter domains and termination rules; compare each with an independent reference. |
+| SRC-03.1 | SRC-03 | Compose foreground population distributions | Define weighted samples, rates, selection and uncertainty independently of detector response. Check population normalization and sums over disjoint subsets. |
+| SRC-04.1 | SRC-04 | Validate spectral contributions | Check positive finite spectra, frequency scaling within stated approximation domains, redshift handling and sensitivity to discretization. |
+
+Record the exact test command, input/model versions, expected quantities and tolerance rationale in the validation documentation. Mark a checkpoint complete only when its required evidence exists.

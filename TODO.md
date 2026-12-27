@@ -5,3 +5,12 @@
 - [ ] **SRC-03 - Implement population interfaces**: Represent sampling distributions, weights, selection conditions and uncertainty without detector-specific projections.
 - [ ] **SRC-04 - Validate waveform and population contracts**: Check dimensions, parameter domains, numerical convergence, normalization and reference comparisons.
 - [ ] **SRC-05 - Package source interfaces**: Release independent Python API, CLI and notebook examples using synthetic fixtures.
+
+## Implementation checkpoints
+
+Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
+
+- [ ] **SRC-01.1 - Distinguish source and observer frames**: Record mass and frequency frame, redshift, distance convention, inclination and polarization. Test round trips and explicit rejection of incompatible frames.
+- [ ] **SRC-02.1 - Specify compact-binary waveform families**: Expose documented BBH, BNS and other supported waveform adapters with parameter domains and termination rules; compare each with an independent reference.
+- [ ] **SRC-03.1 - Compose foreground population distributions**: Define weighted samples, rates, selection and uncertainty independently of detector response. Check population normalization and sums over disjoint subsets.
+- [ ] **SRC-04.1 - Validate spectral contributions**: Check positive finite spectra, frequency scaling within stated approximation domains, redshift handling and sensitivity to discretization.
