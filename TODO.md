@@ -14,3 +14,7 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 - [ ] **SRC-02.1 - Specify compact-binary waveform families**: Expose documented BBH, BNS and other supported waveform adapters with parameter domains and termination rules; compare each with an independent reference.
 - [ ] **SRC-03.1 - Compose foreground population distributions**: Define weighted samples, rates, selection and uncertainty independently of detector response. Check population normalization and sums over disjoint subsets.
 - [ ] **SRC-04.1 - Validate spectral contributions**: Check positive finite spectra, frequency scaling within stated approximation domains, redshift handling and sensitivity to discretization.
+
+## Current implementation evidence
+
+- SRC-01.1, SRC-02.1: A detector-independent Python reference implements SI chirp mass, circular Kepler GW frequency, quadrupole frequency evolution, and fixed-redshift observer-frame transformations. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.

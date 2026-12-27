@@ -1,6 +1,6 @@
 # Validation
 
-The scientific requirements and interface design are defined. Model implementations and physical validation are planned.
+A detector-independent Python reference implements SI chirp mass, circular Kepler GW frequency, quadrupole frequency evolution, and fixed-redshift observer-frame transformations.
 
 | Qualification | Evidence |
 | --- | --- |
@@ -19,3 +19,9 @@ The scientific requirements and interface design are defined. Model implementati
 - SRC-05: Release independent Python API, CLI and notebook examples using synthetic fixtures.
 
 Scientific results and performance targets are not established by documentation or contract tests alone.
+
+## Implemented numerical reference and current limitations
+
+- SRC-01.1 / SRC-02.1: analytic tests cover chirp mass symmetry, Kepler frequency, redshift and time dilation, quadrupole energy balance and redshifted chirp-mass equivalence. Relative comparison tolerances are 1e-13 to 2e-13.
+- References: [The Evolution of Compact Binary Star Systems](https://link.springer.com/article/10.12942/lrr-2014-3), section 3.1.2; [Cosmic Variance in the Nanohertz Gravitational Wave Background](https://iopscience.iop.org/article/10.3847/0004-637X/819/2/163), section 2.4.
+- Limitations: leading Newtonian circular point-mass approximation only; no tides, mass transfer, eccentricity, spin, relativistic merger, full waveform or detector projection.

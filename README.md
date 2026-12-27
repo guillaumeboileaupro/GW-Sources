@@ -8,7 +8,7 @@ Source parameter sets, intrinsic waveform representations, source population man
 
 ## Development status
 
-The scientific requirements and interface design are defined. Model implementations and physical validation are planned.
+A detector-independent Python reference implements SI chirp mass, circular Kepler GW frequency, quadrupole frequency evolution, and fixed-redshift observer-frame transformations.
 
 ## Technology
 
@@ -24,6 +24,7 @@ Python; optional native kernels. Linux is the target platform. Software releases
 
 ```bash
 python3 scripts/check_specification.py
+PYTHONPATH=src python3 -m unittest discover -s tests -v
 ```
 
 - [Requirements](SPECIFICATIONS.md)
