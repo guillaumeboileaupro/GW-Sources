@@ -27,3 +27,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] Establish a single detector-independent circular binary reference with source-frame mass/frequency and observer-frame redshift, distance and polarization; check Kepler frequency, chirp scaling and amplitude against an independent waveform calculation before population mixtures.
 - [ ] Attach source family, approximation domain, reference frame and time/frequency conventions to waveform outputs; test rejection of incompatible frames by LISA/ET adapters.
+
+## Next integrated scientific milestones (2026-12-29)
+
+- [ ] **SRC-02.2**: Define a shared complex harmonic and time-domain polarization waveform contract with phase origin, right-handed sky/propagation vectors, units and frequency frame. Independently verify circular-binary plus/cross amplitude and phase, then pass the same fixture to LISA-Source and ET-Source.
+- [ ] **SRC-03.2**: Define component-level truth and subgroup weight metadata for foreground mixtures without imposing a detector response. Verify count/rate/strain distinctions and finite-observation residual support with DWDs/EMRIs.
