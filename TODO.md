@@ -22,3 +22,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current spectral research implementation
 
 - An explicit reference-amplitude power law complements the circular-binary reference. See [validation](docs/VALIDATION.md). Further acceptance criteria remain open.
+
+## Observation and spectral qualification checkpoints
+
+- [ ] Establish a single detector-independent circular binary reference with source-frame mass/frequency and observer-frame redshift, distance and polarization; check Kepler frequency, chirp scaling and amplitude against an independent waveform calculation before population mixtures.
+- [ ] Attach source family, approximation domain, reference frame and time/frequency conventions to waveform outputs; test rejection of incompatible frames by LISA/ET adapters.
