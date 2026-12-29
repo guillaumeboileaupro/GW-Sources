@@ -14,7 +14,9 @@ An explicit reference-amplitude power law complements the circular-binary refere
 
 ## Technology
 
-Python; optional native kernels. Linux is the target platform. Software releases are distributed through GitHub Releases and applicable Python and Conda package channels.
+Rust-first production on Linux; independent C++20 scientific and CUDA/ROCm backends where justified. Python is a reference, notebook/CLI interface or framework-specific adapter, not the sole production engine. PyO3 binds Rust and pybind11 binds C++; common versioned data contracts, parallel CPU and distributed Slurm/HTCondor task design are required from the start. No unconditional CUDA dependency or silent backend fallback.
+
+Implement source-frame waveform and population kernels in Rust; use GW-CPP for validated scientific/GPU backends when beneficial. Python exposes model selection, plots and reference equations.
 
 ## Dependencies
 
@@ -26,7 +28,8 @@ Python; optional native kernels. Linux is the target platform. Software releases
 
 ```bash
 python3 scripts/check_specification.py
-PYTHONPATH=src python3 -m unittest discover -s tests -v
+python3 -m pip install -r requirements-test.txt -e .
+python3 -m unittest discover -s tests -v
 ```
 
 - [Requirements](SPECIFICATIONS.md)

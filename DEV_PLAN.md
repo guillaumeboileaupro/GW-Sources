@@ -61,3 +61,16 @@ Start with contracts and independently runnable synthetic fixtures. Implement mo
 | SRC-04.1 | SRC-04 | Validate spectral contributions | Check positive finite spectra, frequency scaling within stated approximation domains, redshift handling and sensitivity to discretization. |
 
 Record the exact test command, input/model versions, expected quantities and tolerance rationale in the validation documentation. Mark a checkpoint complete only when its required evidence exists.
+
+## Native production gate
+
+Rust-first production on Linux; independent C++20 scientific and CUDA/ROCm backends where justified. Python is a reference, notebook/CLI interface or framework-specific adapter, not the sole production engine. PyO3 binds Rust and pybind11 binds C++; common versioned data contracts, parallel CPU and distributed Slurm/HTCondor task design are required from the start. No unconditional CUDA dependency or silent backend fallback.
+
+Implement source-frame waveform and population kernels in Rust; use GW-CPP for validated scientific/GPU backends when beneficial. Python exposes model selection, plots and reference equations.
+
+1. Inventory validated reference kernels and boundary contracts.
+2. Implement independent Rust production libraries and C++ scientific/GPU kernels by demonstrated need; expose safe PyO3/pybind11 adapters.
+3. Compare against Python/reference physics using versioned constants, data, seeds and tolerances.
+4. Measure parallel scaling, memory, deterministic CPU behavior and supported GPU/HPC execution through GW-Compute; preserve Linux-only qualification.
+
+Python-only implementation is not production completion.
