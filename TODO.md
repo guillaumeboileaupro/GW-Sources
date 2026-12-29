@@ -32,3 +32,10 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 
 - [ ] **SRC-02.2**: Define a shared complex harmonic and time-domain polarization waveform contract with phase origin, right-handed sky/propagation vectors, units and frequency frame. Independently verify circular-binary plus/cross amplitude and phase, then pass the same fixture to LISA-Source and ET-Source.
 - [ ] **SRC-03.2**: Define component-level truth and subgroup weight metadata for foreground mixtures without imposing a detector response. Verify count/rate/strain distinctions and finite-observation residual support with DWDs/EMRIs.
+
+## Native-first architecture correction
+
+- [ ] **Native production gate**: Implement source-frame waveform and population kernels in Rust; use GW-CPP for validated scientific/GPU backends when beneficial. Python exposes model selection, plots and reference equations. Record owned native API, shared data schema, independent scientific parity, Linux build, parallel CPU and bounded-memory measurements. Qualify CUDA/ROCm and distributed execution by workload; do not close this gate on documentation or Python-only tests.
+- [ ] **Constants and configuration gate**: Audit all physical literals and consume versioned GW-Constants where applicable; retain explicit configuration, reference fixtures and historical parameter sets; test unit and binary64 parity.
+
+- [x] Replace audited production physical literals with GW-Constants 9fe32be; unchanged nominal model choices and independent test values. Verify remaining literals as model inputs or dedicated reference cases.

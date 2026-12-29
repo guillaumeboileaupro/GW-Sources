@@ -8,6 +8,7 @@ version = "0.1.0.dev0"
 description = "Detector-independent astrophysical waveform and population model interfaces."
 requires-python = ">=3.10"
 license = {text = "GPL-3.0-only"}
+dependencies = ["gw-constants @ git+https://github.com/guillaumeboileaupro/GW-Constants.git@9fe32be3d39e883388903c8738179a75d7972c1c"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

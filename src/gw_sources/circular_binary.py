@@ -6,8 +6,7 @@ No tides, mass transfer, eccentricity, spin or relativistic merger model.
 """
 from math import exp, isfinite, log, log1p, pi
 
-G_SI = 6.67430e-11
-C_SI = 299792458.0
+from gw_constants import G_M3_KG_S2 as G_SI, C_M_S as C_SI
 
 
 def _positive(value: float, label: str) -> float:
