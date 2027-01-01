@@ -23,3 +23,5 @@ jobs:
         run: python3 -m pip install -r requirements-test.txt -e .
       - name: Run implementation tests
         run: python3 -m unittest discover -s tests -v
+      - name: Run the documented notebook evidence command
+        run: python3 -m gw_sources.source_evidence "$RUNNER_TEMP/evidence"
