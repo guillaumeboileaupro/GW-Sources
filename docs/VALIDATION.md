@@ -30,3 +30,17 @@ Scientific results and performance targets are not established by documentation 
 
 - SRC-03.1: dimensionless Omega power law tests cover reference normalization, compact-binary slope 2/3 and invalid frequencies. This is a phenomenological template, not a population synthesis.
 - Scientific reference: [Spectral separation of the stochastic gravitational-wave background for LISA](https://doi.org/10.1103/PhysRevD.103.103529).
+
+## Source and observer frames (SRC-01.1)
+
+| Quantity | Convention |
+| --- | --- |
+| Mass, GW frequency | SI, each labelled `source` or `observer`; M_obs = (1+z) M_src, f_obs = f_src/(1+z) |
+| Distance | m, `luminosity`, `transverse_comoving` or `angular_diameter`; D_L = (1+z) D_M = (1+z)^2 D_A |
+| Inclination | rad in [0, pi], orbital angular momentum to source-observer propagation direction |
+| Polarization | rad in [0, pi), right-handed rotation of the wave basis about the propagation direction |
+
+- `tests/test_frames.py` checks hand-evaluated values, frame and distance round trips (relative tolerance 2e-13), mixed-frame catalogue entries and rejection of incompatible frames, including at z=0.
+- Independent amplitude reference: numerical second derivatives of the mass quadrupole of two orbiting point masses, in the source frame with transverse comoving distance, agree with the observer-frame amplitudes with luminosity distance for five inclinations at z=0 and z=1.7. The 2e-6 tolerance covers the central-difference truncation error.
+- Polarization rotation is compared with explicit contraction of the strain tensor in the rotated basis.
+- Limitations: leading quadrupole of circular Newtonian binaries; no peculiar velocity, lensing, cosmological distance calculation, waveform phase or detector projection. This is a Python reference; the native production gate remains open.
