@@ -10,7 +10,7 @@
 
 Complete these checkpoints within their parent tasks; keep the parent open until its acceptance checks are satisfied.
 
-- [ ] **SRC-01.1 - Distinguish source and observer frames**: Record mass and frequency frame, redshift, distance convention, inclination and polarization. Test round trips and explicit rejection of incompatible frames.
+- [x] **SRC-01.1 - Distinguish source and observer frames**: Record mass and frequency frame, redshift, distance convention, inclination and polarization. Test round trips and explicit rejection of incompatible frames.
 - [ ] **SRC-02.1 - Specify compact-binary waveform families**: Expose documented BBH, BNS and other supported waveform adapters with parameter domains and termination rules; compare each with an independent reference.
 - [ ] **SRC-03.1 - Compose foreground population distributions**: Define weighted samples, rates, selection and uncertainty independently of detector response. Check population normalization and sums over disjoint subsets.
 - [ ] **SRC-04.1 - Validate spectral contributions**: Check positive finite spectra, frequency scaling within stated approximation domains, redshift handling and sensitivity to discretization.
@@ -18,6 +18,8 @@ Complete these checkpoints within their parent tasks; keep the parent open until
 ## Current implementation evidence
 
 - SRC-01.1, SRC-02.1: A detector-independent Python reference implements SI chirp mass, circular Kepler GW frequency, quadrupole frequency evolution, and fixed-redshift observer-frame transformations. See [validation](docs/VALIDATION.md). Checkpoints remain open for the outstanding acceptance criteria.
+
+- SRC-01.1: `gw_sources.frames` records mass and frequency frames separately, redshift, distance convention, inclination and polarization, and rejects incompatible frames. Linux CI passed on PR #6.
 
 ## Current spectral research implementation
 
